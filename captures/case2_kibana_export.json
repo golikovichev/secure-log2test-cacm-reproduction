@@ -1,0 +1,20 @@
+{
+  "hits": {
+    "total": 1,
+    "hits": [
+      {
+        "_id": "doc-002",
+        "_source": {
+          "@timestamp": "2026-06-02T09:00:00Z",
+          "method": "POST",
+          "url": "http://localhost:8080/users",
+          "status": 201,
+          "headers": {
+            "Content-Type": "application/json"
+          },
+          "body": "{\"id\": 42, \"email\": \"reproduction@example.com\"}"
+        }
+      }
+    ]
+  }
+}

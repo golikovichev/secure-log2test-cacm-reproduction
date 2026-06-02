@@ -1,0 +1,19 @@
+{
+  "hits": {
+    "total": 1,
+    "hits": [
+      {
+        "_id": "doc-001",
+        "_source": {
+          "@timestamp": "2026-06-02T09:00:00Z",
+          "method": "GET",
+          "url": "http://localhost:8080/healthz",
+          "status": 200,
+          "headers": {
+            "Accept": "text/plain"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "event_id": "evt-001",
+  "breadcrumbs": [
+    {
+      "type": "http",
+      "category": "fetch",
+      "data": {
+        "method": "POST",
+        "url": "https://api.example-payments.test/charges",
+        "headers": {
+          "Authorization": "Bearer [REDACTED]",
+          "Content-Type": "application/json"
+        },
+        "body": "{\"amount\": 1000, \"currency\": \"USD\"}",
+        "status_code": 200
+      },
+      "timestamp": "2026-06-02T09:00:00Z"
+    }
+  ]
+}

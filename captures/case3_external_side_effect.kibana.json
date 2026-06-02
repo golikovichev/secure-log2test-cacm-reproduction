@@ -1,0 +1,21 @@
+{
+  "hits": {
+    "total": 1,
+    "hits": [
+      {
+        "_id": "doc-003",
+        "_source": {
+          "@timestamp": "2026-06-02T09:00:00Z",
+          "method": "POST",
+          "url": "https://api.example-payments.test/charges",
+          "status": 200,
+          "headers": {
+            "Authorization": "Bearer [REDACTED]",
+            "Content-Type": "application/json"
+          },
+          "body": "{\"amount\": 1000, \"currency\": \"USD\"}"
+        }
+      }
+    ]
+  }
+}
